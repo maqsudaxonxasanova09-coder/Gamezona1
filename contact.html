@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR - FLEX -->
+    <nav class="navbar">
+        <h2 class="logo">🎮 GameZone</h2>
+        <div class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О нас</a>
+            <a href="contact.html">Контакты</a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT - GRID -->
+    <main class="main">
+        <div class="contact-container">
+            
+            <div class="page-header">
+                <h1>Свяжитесь с нами</h1>
+                <p>Мы всегда рады помочь и ответить на ваши вопросы!</p>
+            </div>
+
+            <!-- Contact Wrapper - GRID 2 колонки -->
+            <div class="contact-wrapper">
+                
+                <!-- Контактная информация -->
+                <div class="contact-info-card">
+                    <h3>📞 Контактные данные</h3>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text"><strong>Email</strong><p>gamezone@mail.com</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-text"><strong>Телефон</strong><p>+998 90 123 45 67</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text"><strong>Адрес</strong><p>г. Ташкент, ул. Буюк Турон, 15</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-text"><strong>Режим работы</strong><p>Пн-Пт: 09:00 - 18:00</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Форма обратной связи -->
+                <div class="contact-form-card">
+                    <h3>✉️ Напишите нам</h3>
+                    <form id="contactForm">
+                        <div class="form-group"><input type="text" placeholder="Ваше имя" required></div>
+                        <div class="form-group"><input type="email" placeholder="Ваш Email" required></div>
+                        <div class="form-group"><input type="text" placeholder="Тема сообщения"></div>
+                        <div class="form-group"><textarea placeholder="Ваше сообщение..." required></textarea></div>
+                        <button type="submit" class="submit-btn" onclick="event.preventDefault(); alert('Спасибо! Мы свяжемся с вами.')">Отправить</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Social Grid -->
+            <h3 class="section-title">🌐 Мы в соцсетях</h3>
+            <div class="social-grid">
+                <a href="#" class="social-card"><span class="social-icon">📘</span><span>Facebook</span></a>
+                <a href="#" class="social-card"><span class="social-icon">📸</span><span>Instagram</span></a>
+                <a href="#" class="social-card"><span class="social-icon">🐦</span><span>Twitter</span></a>
+                <a href="#" class="social-card"><span class="social-icon">💬</span><span>Discord</span></a>
+                <a href="#" class="social-card"><span class="social-icon">💼</span><span>LinkedIn</span></a>
+                <a href="#" class="social-card"><span class="social-icon">🎵</span><span>TikTok</span></a>
+            </div>
+
+            <!-- Map placeholder -->
+            <div class="map-container">
+                <div class="map-placeholder">🗺️ г. Ташкент, ул. Буюк Турон, 15</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 GameZone | Все права защищены</p>
+    </footer>
+
+</body>
+</html>
